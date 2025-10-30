@@ -1,0 +1,9 @@
+flask
+torch
+numpy
+pandas
+scikit-learn
+transformers
+datasets
+beautifulsoup4
+lxml
